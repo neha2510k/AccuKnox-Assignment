@@ -63,8 +63,6 @@ Press Ctrl+C in Terminal 1 to stop the server.
 
 ## Problem Statement 2
 
-## Problem Statement 2
-
 ### 2.1 Self-Assessment
 
 | Technology | Rating |
