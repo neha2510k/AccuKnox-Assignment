@@ -1,0 +1,10 @@
+{
+    "students": [
+        {"id": "S01", "name": "Asha", "score": 72},
+        {"id": "S02", "name": "Dev", "score": 85},
+        {"id": "S03", "name": "Mira", "score": 68},
+        {"id": "S04", "name": "Nikhil", "score": 91},
+        {"id": "S05", "name": "Riya", "score": 79},
+        {"id": "S06", "name": "Zoya", "score": 85}
+    ]
+}

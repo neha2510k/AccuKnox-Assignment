@@ -1,0 +1,10 @@
+*.db
+*.db-*
+__pycache__/
+.venv/
+.env
+*.db
+*.db-*
+__pycache__/
+.venv/
+.env
