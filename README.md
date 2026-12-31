@@ -194,6 +194,8 @@ incorrect information.
 [View MediVault on GitHub](https://github.com/neha2510k/MediVault)
 
 ### Why It Was Challenging
--Balancing patient privacy with emergency access was challenging.
--Timestamp differences between Java and MySQL caused audit log verification issues.
--Integrating the AI service required handling failures without disrupting the application.
+- Balancing patient privacy with emergency access was challenging.
+
+- Timestamp differences between Java and MySQL caused audit log verification issues.
+
+- Integrating the AI service required handling failures without disrupting the application.
